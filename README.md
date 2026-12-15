@@ -12,4 +12,4 @@
 * GitHub Pages
 
 Опубликованная версия:
-https://github.io
+[https://github.io](https://saiferlvd.github.io/my-site-visit/)
